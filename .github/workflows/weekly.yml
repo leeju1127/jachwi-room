@@ -1,0 +1,62 @@
+name: 매주 새 자료로 사이트 만들기
+
+on:
+  schedule:
+    - cron: "17 1 * * 1"
+    - cron: "17 1 * * 4"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: GenRank 새 자료 받기
+        if: github.event_name != 'push'
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: python scripts/fetch_genrank.py
+
+      - name: 바뀐 자료 저장하기
+        if: github.event_name != 'push'
+        run: |
+          if ! git diff --quiet data/genrank.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "GenRank 새 자료" data/genrank.json
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: 사이트 만들고 확인하기
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          REPO_URL: https://github.com/${{ github.repository }}
+        run: |
+          python scripts/build.py
+          python scripts/check.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: deploy
