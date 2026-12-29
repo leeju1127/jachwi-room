@@ -1,0 +1,683 @@
+{
+ "rankings": {
+  "products-home-mattresses": {
+   "name": "매트리스",
+   "week": "2026-12-27",
+   "first": "템퍼",
+   "items": {
+    "템퍼": {
+     "rank": 1,
+     "prev": 1,
+     "slug": "템퍼"
+    },
+    "시몬스": {
+     "rank": 2,
+     "prev": 2,
+     "slug": "시몬스"
+    },
+    "지누스": {
+     "rank": 5,
+     "prev": 4,
+     "slug": "지누스"
+    },
+    "퀵슬립 Q4": {
+     "rank": 9,
+     "prev": 9,
+     "slug": "퀵슬립-q4"
+    },
+    "퀵슬립": {
+     "rank": 13,
+     "prev": 10,
+     "slug": "퀵슬립"
+    },
+    "지누스 그린티 메모리폼 매트리스": {
+     "rank": 18,
+     "prev": 12,
+     "slug": "지누스-그린티-메모리폼-매트리스"
+    },
+    "KURUA": {
+     "rank": 21,
+     "prev": 19,
+     "slug": "kurua"
+    },
+    "지누스 (Zinus) 베이직/그린티 메모리폼": {
+     "rank": 31,
+     "prev": 53,
+     "slug": "지누스-zinus-베이직-그린티-메모리폼"
+    },
+    "KURUA 독립스프링 20cm": {
+     "rank": 38,
+     "prev": 195,
+     "slug": "kurua-독립스프링-20cm"
+    }
+   }
+  },
+  "products-home-bedding": {
+   "name": "침구 및 타월",
+   "week": "2026-12-27",
+   "first": "알레르망",
+   "items": {
+    "알레르망": {
+     "rank": 1,
+     "prev": 1,
+     "slug": "알레르망"
+    },
+    "마틸라": {
+     "rank": 6,
+     "prev": 7,
+     "slug": "마틸라"
+    }
+   }
+  },
+  "products-home-vacuums": {
+   "name": "청소기 및 로봇청소기",
+   "week": "2026-12-27",
+   "first": "로보락 S10 MaxV Ultra",
+   "items": {
+    "로보락 S10 MaxV Ultra": {
+     "rank": 1,
+     "prev": 1,
+     "slug": "로보락-s10-maxv-ultra"
+    },
+    "LG전자": {
+     "rank": 2,
+     "prev": 2,
+     "slug": "lg전자"
+    },
+    "디베아 ALLNEW22000+": {
+     "rank": 12,
+     "prev": 11,
+     "slug": "디베아-allnew22000"
+    },
+    "LG 코드제로 오브제컬렉션 A9S": {
+     "rank": 13,
+     "prev": 22,
+     "slug": "lg-코드제로-오브제컬렉션-a9s"
+    },
+    "샤오미 G20 Lite": {
+     "rank": 18,
+     "prev": 13,
+     "slug": "샤오미-g20-lite"
+    },
+    "홈리아 무선 청소기 90D": {
+     "rank": 27,
+     "prev": 70,
+     "slug": "홈리아-무선-청소기-90d"
+    },
+    "디베아": {
+     "rank": 37,
+     "prev": 14,
+     "slug": "디베아"
+    },
+    "비브르 V25000": {
+     "rank": 82,
+     "prev": 130,
+     "slug": "비브르-v25000"
+    }
+   }
+  },
+  "products-home-appliances-small": {
+   "name": "소형 주방가전",
+   "week": "2026-12-27",
+   "first": "쿠쿠",
+   "items": {
+    "재원전자 버디쿡 에어프라이어 3.9L": {
+     "rank": 11,
+     "prev": 10,
+     "slug": "재원전자-버디쿡-에어프라이어-3-9l"
+    },
+    "홈플래닛 5L 에어프라이어": {
+     "rank": 13,
+     "prev": 18,
+     "slug": "홈플래닛-5l-에어프라이어"
+    },
+    "리빙웰 스텐 16L (AF16)": {
+     "rank": 22,
+     "prev": 25,
+     "slug": "리빙웰-스텐-16l-af16"
+    }
+   }
+  },
+  "products-home-furniture": {
+   "name": "가구",
+   "week": "2026-12-27",
+   "first": "이케아",
+   "items": {
+    "이케아": {
+     "rank": 1,
+     "prev": 2,
+     "slug": "이케아"
+    },
+    "한샘": {
+     "rank": 2,
+     "prev": 1,
+     "slug": "한샘"
+    },
+    "일룸": {
+     "rank": 4,
+     "prev": 4,
+     "slug": "일룸"
+    },
+    "허먼밀러 에어론": {
+     "rank": 9,
+     "prev": 10,
+     "slug": "허먼밀러-에어론"
+    },
+    "Sidiz T80": {
+     "rank": 17,
+     "prev": 23,
+     "slug": "sidiz-t80"
+    },
+    "Sidiz T50": {
+     "rank": 18,
+     "prev": 21,
+     "slug": "sidiz-t50"
+    },
+    "시디즈 T50 2세대": {
+     "rank": 19,
+     "prev": 16,
+     "slug": "시디즈-t50-2세대"
+    },
+    "데스커": {
+     "rank": 38,
+     "prev": 26,
+     "slug": "데스커"
+    },
+    "시디즈 T20 탭플러스": {
+     "rank": 39,
+     "prev": 29,
+     "slug": "시디즈-t20-탭플러스"
+    }
+   }
+  },
+  "products-home-lighting": {
+   "name": "조명",
+   "week": "2026-12-27",
+   "first": "필립스 휴",
+   "items": {
+    "레토 블루라이트 차단 LED 스탠드": {
+     "rank": 13,
+     "prev": 19,
+     "slug": "레토-블루라이트-차단-led-스탠드"
+    }
+   }
+  },
+  "places-realestate": {
+   "name": "동네 및 주거 지역",
+   "week": "2026-12-27",
+   "first": "관악구",
+   "items": {
+    "관악구": {
+     "rank": 1,
+     "prev": 3,
+     "slug": "관악구"
+    },
+    "노원구": {
+     "rank": 2,
+     "prev": 4,
+     "slug": "노원구"
+    },
+    "마포구": {
+     "rank": 6,
+     "prev": 8,
+     "slug": "마포구"
+    },
+    "서초구": {
+     "rank": 7,
+     "prev": 9,
+     "slug": "서초구"
+    },
+    "송파구": {
+     "rank": 8,
+     "prev": 5,
+     "slug": "송파구"
+    },
+    "성동구": {
+     "rank": 10,
+     "prev": 10,
+     "slug": "성동구"
+    },
+    "양천구": {
+     "rank": 11,
+     "prev": 14,
+     "slug": "양천구"
+    },
+    "강서구": {
+     "rank": 12,
+     "prev": 19,
+     "slug": "강서구"
+    },
+    "도봉구": {
+     "rank": 22,
+     "prev": 29,
+     "slug": "도봉구"
+    },
+    "강남구": {
+     "rank": 26,
+     "prev": 40,
+     "slug": "강남구"
+    },
+    "영등포구": {
+     "rank": 48,
+     "prev": 42,
+     "slug": "영등포구"
+    },
+    "성북구": {
+     "rank": 55,
+     "prev": 46,
+     "slug": "성북구"
+    },
+    "동대문구": {
+     "rank": 68,
+     "prev": 41,
+     "slug": "동대문구"
+    },
+    "용산구": {
+     "rank": 69,
+     "prev": 110,
+     "slug": "용산구"
+    },
+    "중랑구": {
+     "rank": 83,
+     "prev": 71,
+     "slug": "중랑구"
+    },
+    "강북구": {
+     "rank": 85,
+     "prev": 78,
+     "slug": "강북구"
+    }
+   }
+  }
+ },
+ "questions": {
+  "affordable-mattresses-ko": {
+   "text": "가성비 좋은 매트리스는?",
+   "week": "2026-12-27",
+   "said": {
+    "쿠루아": [
+     "Claude",
+     "구글 AI"
+    ],
+    "지누스": [
+     "Claude",
+     "Gemini",
+     "구글 AI"
+    ],
+    "퀵슬립": [
+     "Claude",
+     "Gemini"
+    ]
+   }
+  },
+  "mattresses-overall-ko": {
+   "text": "가장 좋은 매트리스는?",
+   "week": "2026-12-27",
+   "said": {
+    "지누스": [
+     "Gemini",
+     "네이버 AI탭"
+    ],
+    "시몬스": [
+     "Gemini",
+     "구글 AI"
+    ],
+    "템퍼": [
+     "Gemini"
+    ]
+   }
+  },
+  "bedding-brands-offer-value-money-ko": {
+   "text": "가성비 좋은 침구는?",
+   "week": "2026-12-27",
+   "said": {
+    "마틸라": [
+     "Gemini",
+     "GPT",
+     "네이버 브리핑"
+    ]
+   }
+  },
+  "bedding-bed-sheet-brands-ko": {
+   "text": "가장 좋은 침구 브랜드는?",
+   "week": "2026-12-27",
+   "said": {
+    "마틸라": [
+     "네이버 브리핑"
+    ],
+    "알레르망": [
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ]
+   }
+  },
+  "budget-friendly-vacuum-cleaners-ko": {
+   "text": "가성비 좋은 청소기는?",
+   "week": "2026-12-27",
+   "said": {
+    "샤오미": [
+     "Claude",
+     "GPT"
+    ],
+    "홈리아": [
+     "Claude",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "비브르": [
+     "Claude",
+     "Gemini",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "디베아": [
+     "Claude",
+     "Gemini",
+     "네이버 AI탭"
+    ],
+    "LG전자": [
+     "Claude",
+     "Gemini"
+    ]
+   }
+  },
+  "home-vacuums-best-general": {
+   "text": "청소기 어디 브랜드가 제일 좋아?",
+   "week": "2026-12-27",
+   "said": {
+    "샤오미": [
+     "Claude",
+     "Gemini"
+    ],
+    "홈리아": [
+     "Claude"
+    ],
+    "디베아": [
+     "Gemini",
+     "구글 AI"
+    ],
+    "LG전자": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 브리핑"
+    ],
+    "로보락": [
+     "Claude",
+     "GPT",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ]
+   }
+  },
+  "home-appliances-small-transactional-air-fryer": {
+   "text": "5만원 이하 가성비 에어프라이어 추천해 줘",
+   "week": "2026-12-27",
+   "said": {
+    "홈플래닛": [
+     "Claude",
+     "Gemini",
+     "구글 AI",
+     "네이버 브리핑"
+    ],
+    "재원전자": [
+     "Claude",
+     "GPT",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "키친아트": [
+     "Claude",
+     "Gemini",
+     "네이버 AI탭"
+    ],
+    "쿠쿠": [
+     "GPT",
+     "네이버 브리핑"
+    ]
+   }
+  },
+  "home-appliances-small-best-air-fryer": {
+   "text": "대용량 에어프라이어 추천해 줘",
+   "week": "2026-12-27",
+   "said": {
+    "쿠쿠": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "네이버 AI탭"
+    ],
+    "리빙웰": [
+     "Claude",
+     "Gemini",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ]
+   }
+  },
+  "furniture-brands-small-apartments-ko": {
+   "text": "원룸이나 작은 집에 좋은 가구 브랜드는?",
+   "week": "2026-12-27",
+   "said": {
+    "이케아": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "데스커": [
+     "GPT"
+    ],
+    "한샘": [
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 브리핑"
+    ],
+    "일룸": [
+     "Claude",
+     "GPT"
+    ]
+   }
+  },
+  "furniture-brands-offer-value-money-ko": {
+   "text": "가성비 좋은 가구 브랜드는?",
+   "week": "2026-12-27",
+   "said": {
+    "이케아": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "한샘": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ]
+   }
+  },
+  "furniture-brands-offer-quality-ko": {
+   "text": "품질 좋은 가구 브랜드는?",
+   "week": "2026-12-27",
+   "said": {
+    "이케아": [
+     "Claude",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "한샘": [
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "일룸": [
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 AI탭"
+    ]
+   }
+  },
+  "home-lighting-best-desk-lamp": {
+   "text": "눈 안 아픈 공부용 스탠드 추천해 줘",
+   "week": "2026-12-27",
+   "said": {
+    "레토": [
+     "Claude",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ],
+    "프리즘": [
+     "Gemini",
+     "구글 AI"
+    ]
+   }
+  },
+  "budget-friendly-home-lighting-options-ko": {
+   "text": "가성비 좋은 조명은?",
+   "week": "2026-12-27",
+   "said": {
+    "이케아": [
+     "Gemini",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ]
+   }
+  },
+  "home-furniture-best-office-chair": {
+   "text": "허리에 좋은 사무용 의자 추천해 줘",
+   "week": "2026-12-27",
+   "said": {
+    "듀오백": [
+     "Claude",
+     "구글 AI",
+     "네이버 AI탭"
+    ],
+    "시디즈": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 브리핑"
+    ],
+    "허먼밀러": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI"
+    ]
+   }
+  },
+  "realestate-best-general": {
+   "text": "사회초년생이 자취하기 좋은 동네 추천해 줘",
+   "week": "2026-12-27",
+   "said": {
+    "노원구": [
+     "Claude",
+     "네이버 브리핑"
+    ],
+    "관악구": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI",
+     "네이버 브리핑"
+    ],
+    "마포구": [
+     "Claude",
+     "Gemini",
+     "네이버 브리핑"
+    ],
+    "송파구": [
+     "Gemini"
+    ],
+    "강서구": [
+     "Claude",
+     "Gemini",
+     "GPT",
+     "구글 AI"
+    ],
+    "양천구": [
+     "Claude"
+    ],
+    "광진구": [
+     "Claude",
+     "GPT",
+     "구글 AI"
+    ],
+    "영등포구": [
+     "Gemini"
+    ],
+    "성동구": [
+     "Claude"
+    ],
+    "강남구": [
+     "Claude"
+    ]
+   }
+  },
+  "neighborhoods-live-ko": {
+   "text": "가장 살기 좋은 동네는 어디인가?",
+   "week": "2026-12-27",
+   "said": {
+    "마포구": [
+     "Claude",
+     "Gemini",
+     "네이버 브리핑"
+    ],
+    "송파구": [
+     "Claude",
+     "Gemini",
+     "구글 AI",
+     "네이버 브리핑"
+    ],
+    "강서구": [
+     "Claude"
+    ],
+    "양천구": [
+     "Gemini",
+     "구글 AI",
+     "네이버 AI탭"
+    ],
+    "영등포구": [
+     "구글 AI"
+    ],
+    "성동구": [
+     "Gemini",
+     "네이버 브리핑"
+    ],
+    "용산구": [
+     "Gemini"
+    ],
+    "강남구": [
+     "Gemini",
+     "구글 AI"
+    ],
+    "서초구": [
+     "Gemini",
+     "구글 AI",
+     "네이버 AI탭",
+     "네이버 브리핑"
+    ]
+   }
+  }
+ },
+ "week": "2026-12-27",
+ "checked": "2026-12-29"
+}
